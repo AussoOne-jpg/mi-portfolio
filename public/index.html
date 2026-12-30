@@ -1,47 +1,144 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Jonathan Fernández | Portafolio</title>
-  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body>
-  <header class="hero">
-    <h1>Jonathan Fernández</h1>
-    <p>Ingeniero en Informática · Desarrollo Web, Ciberseguridad & Unity</p>
-    <p class="location">Viña del Mar, Chile</p>
-  </header>
+<body class="bg-slate-950 text-slate-100 antialiased selection:bg-sky-500/30 selection:text-sky-200">
+  <!-- Fondo sutil con degradado -->
+  <div class="fixed inset-0 -z-10 bg-[radial-gradient(ellipse_at_top,_rgba(56,189,248,0.12),_transparent_55%)]"></div>
 
-  <main>
-    <section>
-      <h2>Proyectos destacados</h2>
-      <div class="grid">
-        <article class="card">
-          <h3>Ecollifen E-commerce</h3>
-          <p>Menú mega desplegable y reorganización de taxonomía de productos con Astro, Preact y Tailwind CSS.</p>
-          <span class="tag">Astro / Tailwind</span>
+  <!-- Navegación -->
+  <nav class="sticky top-0 z-20 border-b border-slate-800/80 bg-slate-950/80 backdrop-blur-md">
+    <div class="mx-auto flex max-w-5xl items-center justify-between px-4 py-4 sm:px-6">
+      <a href="#" class="text-lg font-bold tracking-tight text-white">
+        JF<span class="text-sky-400">.</span>
+      </a>
+      <div class="flex items-center gap-6 text-sm text-slate-300">
+        <a href="#proyectos" class="transition hover:text-sky-400">Proyectos</a>
+        <a href="#github" class="transition hover:text-sky-400">GitHub</a>
+        <a
+          href="https://github.com/AussoOne-jpg"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="rounded-full border border-slate-700 bg-slate-900 px-3.5 py-1.5 font-medium text-slate-100 transition hover:border-sky-400/60 hover:text-sky-300"
+        >
+          Ver perfil
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="mx-auto max-w-5xl px-4 py-12 sm:px-6 sm:py-16">
+    <!-- Hero -->
+    <header class="mb-16 sm:mb-20">
+      <span class="inline-flex items-center gap-2 rounded-full border border-sky-500/30 bg-sky-500/10 px-3 py-1 text-xs font-medium text-sky-300">
+        <span class="h-2 w-2 rounded-full bg-emerald-400"></span>
+        Viña del Mar, Chile
+      </span>
+
+      <h1 class="mt-5 text-4xl font-extrabold tracking-tight text-white sm:text-5xl">
+        Jonathan Fernández
+      </h1>
+      <p class="mt-4 max-w-2xl text-base leading-relaxed text-slate-400 sm:text-lg">
+        Ingeniero en Informática enfocado en <span class="text-slate-200">desarrollo web</span>,
+        <span class="text-slate-200">ciberseguridad</span> y <span class="text-slate-200">desarrollo 3D en Unity</span>.
+      </p>
+
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a
+          href="#proyectos"
+          class="rounded-lg bg-sky-500 px-5 py-2.5 text-sm font-semibold text-slate-950 transition hover:bg-sky-400"
+        >
+          Ver proyectos
+        </a>
+        <a
+          href="https://github.com/AussoOne-jpg"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="rounded-lg border border-slate-700 bg-slate-900 px-5 py-2.5 text-sm font-semibold text-slate-200 transition hover:border-slate-500 hover:bg-slate-800"
+        >
+          GitHub (@AussoOne-jpg)
+        </a>
+      </div>
+    </header>
+
+    <!-- Proyectos destacados -->
+    <section id="proyectos" class="mb-16 sm:mb-20">
+      <div class="mb-6 flex items-end justify-between border-b border-slate-800 pb-3">
+        <h2 class="text-2xl font-bold tracking-tight text-white">Proyectos destacados</h2>
+        <span class="text-xs text-slate-500">Selección principal</span>
+      </div>
+
+      <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <article class="group flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/60 p-6 transition hover:-translate-y-1 hover:border-sky-500/50 hover:bg-slate-900">
+          <div>
+            <h3 class="text-lg font-semibold text-white group-hover:text-sky-400 transition">
+              Ecollifen E-commerce
+            </h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-400">
+              Menú mega desplegable y reorganización de taxonomía de productos con Astro, Preact y Tailwind CSS.
+            </p>
+          </div>
+          <div class="mt-5 flex flex-wrap gap-2">
+            <span class="rounded-full border border-slate-700 bg-slate-950 px-2.5 py-0.5 text-xs text-sky-300">Astro</span>
+            <span class="rounded-full border border-slate-700 bg-slate-950 px-2.5 py-0.5 text-xs text-sky-300">Tailwind</span>
+          </div>
         </article>
-        <article class="card">
-          <h3>Simulador 3D en Unity</h3>
-          <p>MVP de tienda automatizada de periféricos con NavMesh, inventario y cajeros automáticos.</p>
-          <span class="tag">Unity / C#</span>
+
+        <article class="group flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/60 p-6 transition hover:-translate-y-1 hover:border-sky-500/50 hover:bg-slate-900">
+          <div>
+            <h3 class="text-lg font-semibold text-white group-hover:text-sky-400 transition">
+              Simulador 3D en Unity
+            </h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-400">
+              MVP de tienda automatizada de periféricos con NavMesh, inventario y cajeros automáticos.
+            </p>
+          </div>
+          <div class="mt-5 flex flex-wrap gap-2">
+            <span class="rounded-full border border-slate-700 bg-slate-950 px-2.5 py-0.5 text-xs text-sky-300">Unity</span>
+            <span class="rounded-full border border-slate-700 bg-slate-950 px-2.5 py-0.5 text-xs text-sky-300">C#</span>
+          </div>
         </article>
-        <article class="card">
-          <h3>Threat Intelligence Dashboard</h3>
-          <p>Proyecto exploratorio de análisis y monitoreo automatizado de amenazas.</p>
-          <span class="tag">Python / SQLite</span>
+
+        <article class="group flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/60 p-6 transition hover:-translate-y-1 hover:border-sky-500/50 hover:bg-slate-900">
+          <div>
+            <h3 class="text-lg font-semibold text-white group-hover:text-sky-400 transition">
+              Threat Intelligence Dashboard
+            </h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-400">
+              Proyecto exploratorio de análisis y monitoreo automatizado de amenazas de seguridad.
+            </p>
+          </div>
+          <div class="mt-5 flex flex-wrap gap-2">
+            <span class="rounded-full border border-slate-700 bg-slate-950 px-2.5 py-0.5 text-xs text-sky-300">Python</span>
+            <span class="rounded-full border border-slate-700 bg-slate-950 px-2.5 py-0.5 text-xs text-sky-300">SQLite</span>
+          </div>
         </article>
       </div>
     </section>
 
-    <section>
-      <h2>Repositorios recientes en GitHub</h2>
-      <div id="repos-container" class="grid">
-        <p>Cargando repositorios desde GitHub...</p>
+    <!-- Repositorios de GitHub -->
+    <section id="github">
+      <div class="mb-6 flex items-end justify-between border-b border-slate-800 pb-3">
+        <h2 class="text-2xl font-bold tracking-tight text-white">Repositorios en GitHub</h2>
+        <span class="text-xs text-slate-500">Sincronizado vía Node.js</span>
+      </div>
+
+      <div id="repos-container" class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <!-- Estado de carga (skeleton) -->
+        <div class="h-40 animate-pulse rounded-2xl border border-slate-800 bg-slate-900/50"></div>
+        <div class="h-40 animate-pulse rounded-2xl border border-slate-800 bg-slate-900/50"></div>
+        <div class="h-40 animate-pulse rounded-2xl border border-slate-800 bg-slate-900/50"></div>
       </div>
     </section>
   </main>
+
+  <footer class="border-t border-slate-800/80 py-8 text-center text-xs text-slate-500">
+    Hecho con Node.js, Express y Tailwind CSS · Jonathan Fernández
+  </footer>
 
   <script src="app.js"></script>
 </body>
