@@ -73,48 +73,72 @@
       </div>
 
       <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-        <article class="group flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/60 p-6 transition hover:-translate-y-1 hover:border-sky-500/50 hover:bg-slate-900">
+        <article
+          data-project-id="ecollifen"
+          role="button"
+          tabindex="0"
+          class="group flex cursor-pointer flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/60 p-6 transition hover:-translate-y-1 hover:border-sky-500/50 hover:bg-slate-900 focus:border-sky-500 focus:outline-none"
+        >
           <div>
-            <h3 class="text-lg font-semibold text-white group-hover:text-sky-400 transition">
+            <h3 class="text-lg font-semibold text-white transition group-hover:text-sky-400">
               Ecollifen E-commerce
             </h3>
             <p class="mt-2 text-sm leading-relaxed text-slate-400">
               Menú mega desplegable y reorganización de taxonomía de productos con Astro, Preact y Tailwind CSS.
             </p>
           </div>
-          <div class="mt-5 flex flex-wrap gap-2">
-            <span class="rounded-full border border-slate-700 bg-slate-950 px-2.5 py-0.5 text-xs text-sky-300">Astro</span>
-            <span class="rounded-full border border-slate-700 bg-slate-950 px-2.5 py-0.5 text-xs text-sky-300">Tailwind</span>
+          <div class="mt-5 flex items-center justify-between gap-2">
+            <div class="flex flex-wrap gap-2">
+              <span class="rounded-full border border-slate-700 bg-slate-950 px-2.5 py-0.5 text-xs text-sky-300">Astro</span>
+              <span class="rounded-full border border-slate-700 bg-slate-950 px-2.5 py-0.5 text-xs text-sky-300">Tailwind</span>
+            </div>
+            <span class="text-xs font-medium text-sky-400">Ver detalles →</span>
           </div>
         </article>
 
-        <article class="group flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/60 p-6 transition hover:-translate-y-1 hover:border-sky-500/50 hover:bg-slate-900">
+        <article
+          data-project-id="unity-sim"
+          role="button"
+          tabindex="0"
+          class="group flex cursor-pointer flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/60 p-6 transition hover:-translate-y-1 hover:border-sky-500/50 hover:bg-slate-900 focus:border-sky-500 focus:outline-none"
+        >
           <div>
-            <h3 class="text-lg font-semibold text-white group-hover:text-sky-400 transition">
+            <h3 class="text-lg font-semibold text-white transition group-hover:text-sky-400">
               Simulador 3D en Unity
             </h3>
             <p class="mt-2 text-sm leading-relaxed text-slate-400">
               MVP de tienda automatizada de periféricos con NavMesh, inventario y cajeros automáticos.
             </p>
           </div>
-          <div class="mt-5 flex flex-wrap gap-2">
-            <span class="rounded-full border border-slate-700 bg-slate-950 px-2.5 py-0.5 text-xs text-sky-300">Unity</span>
-            <span class="rounded-full border border-slate-700 bg-slate-950 px-2.5 py-0.5 text-xs text-sky-300">C#</span>
+          <div class="mt-5 flex items-center justify-between gap-2">
+            <div class="flex flex-wrap gap-2">
+              <span class="rounded-full border border-slate-700 bg-slate-950 px-2.5 py-0.5 text-xs text-sky-300">Unity</span>
+              <span class="rounded-full border border-slate-700 bg-slate-950 px-2.5 py-0.5 text-xs text-sky-300">C#</span>
+            </div>
+            <span class="text-xs font-medium text-sky-400">Ver detalles →</span>
           </div>
         </article>
 
-        <article class="group flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/60 p-6 transition hover:-translate-y-1 hover:border-sky-500/50 hover:bg-slate-900">
+        <article
+          data-project-id="threat-dashboard"
+          role="button"
+          tabindex="0"
+          class="group flex cursor-pointer flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/60 p-6 transition hover:-translate-y-1 hover:border-sky-500/50 hover:bg-slate-900 focus:border-sky-500 focus:outline-none"
+        >
           <div>
-            <h3 class="text-lg font-semibold text-white group-hover:text-sky-400 transition">
+            <h3 class="text-lg font-semibold text-white transition group-hover:text-sky-400">
               Threat Intelligence Dashboard
             </h3>
             <p class="mt-2 text-sm leading-relaxed text-slate-400">
               Proyecto exploratorio de análisis y monitoreo automatizado de amenazas de seguridad.
             </p>
           </div>
-          <div class="mt-5 flex flex-wrap gap-2">
-            <span class="rounded-full border border-slate-700 bg-slate-950 px-2.5 py-0.5 text-xs text-sky-300">Python</span>
-            <span class="rounded-full border border-slate-700 bg-slate-950 px-2.5 py-0.5 text-xs text-sky-300">SQLite</span>
+          <div class="mt-5 flex items-center justify-between gap-2">
+            <div class="flex flex-wrap gap-2">
+              <span class="rounded-full border border-slate-700 bg-slate-950 px-2.5 py-0.5 text-xs text-sky-300">Python</span>
+              <span class="rounded-full border border-slate-700 bg-slate-950 px-2.5 py-0.5 text-xs text-sky-300">SQLite</span>
+            </div>
+            <span class="text-xs font-medium text-sky-400">Ver detalles →</span>
           </div>
         </article>
       </div>
@@ -157,6 +181,65 @@
   <footer class="border-t border-slate-800/80 py-8 text-center text-xs text-slate-500">
     Hecho con Node.js, Express y Tailwind CSS · Jonathan Fernández
   </footer>
+
+  <!-- Modal de detalles de proyecto -->
+  <div
+    id="project-modal"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/80 p-4 backdrop-blur-sm"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+  >
+    <div
+      id="project-modal-panel"
+      class="relative w-full max-w-xl rounded-2xl border border-slate-700 bg-slate-900 p-6 shadow-2xl sm:p-8"
+    >
+      <!-- Botón cerrar -->
+      <button
+        type="button"
+        id="modal-close"
+        aria-label="Cerrar modal"
+        class="absolute right-4 top-4 rounded-lg border border-slate-700 bg-slate-800/80 px-2.5 py-1 text-sm text-slate-300 transition hover:border-sky-400 hover:text-white"
+      >
+        ✕
+      </button>
+
+      <span id="modal-category" class="text-xs font-semibold uppercase tracking-wider text-sky-400"></span>
+      <h3 id="modal-title" class="mt-1 pr-8 text-2xl font-bold text-white"></h3>
+
+      <p id="modal-description" class="mt-4 text-sm leading-relaxed text-slate-300"></p>
+
+      <div class="mt-5">
+        <h4 class="text-xs font-semibold uppercase tracking-wider text-slate-400">
+          Aspectos clave
+        </h4>
+        <ul id="modal-highlights" class="mt-2 space-y-1.5 text-sm text-slate-300 list-disc pl-5"></ul>
+      </div>
+
+      <div id="modal-tags" class="mt-6 flex flex-wrap gap-2"></div>
+
+      <div class="mt-6 flex flex-wrap items-center justify-end gap-3 border-t border-slate-800 pt-4">
+        <button
+          type="button"
+          id="modal-close-bottom"
+          class="rounded-lg border border-slate-700 bg-slate-800 px-4 py-2 text-sm font-medium text-slate-200 transition hover:bg-slate-700"
+        >
+          Cerrar
+        </button>
+        <a
+          id="modal-link"
+          href="https://github.com/AussoOne-jpg"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="rounded-lg bg-sky-500 px-4 py-2 text-sm font-semibold text-slate-950 transition hover:bg-sky-400"
+        >
+          Ver en GitHub →
+        </a>
+      </div>
+    </div>
+  </div>
+
+
 
   <script src="app.js"></script>
 </body>

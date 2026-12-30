@@ -137,3 +137,113 @@ if (searchInput) {
 }
 
 cargarRepositorios();
+
+// --- Modal de proyectos destacados ---
+const FEATURED_PROJECTS = {
+  ecollifen: {
+    category: 'Desarrollo Web · E-commerce',
+    title: 'Ecollifen E-commerce',
+    description:
+      'Desarrollo del componente de menú mega desplegable (MegaMenu.astro) y reorganización de la taxonomía de productos para mejorar la navegación del catálogo.',
+    highlights: [
+      'Menú de navegación multinivel inspirado en grandes tiendas retail.',
+      'Reestructuración de categorías: agrícola, repuestos, insumos, herramientas y consumibles.',
+      'Integración con arquitectura headless basada en WordPress/WooCommerce.',
+    ],
+    tags: ['Astro', 'Preact', 'Tailwind CSS', 'WooCommerce'],
+    url: 'https://github.com/AussoOne-jpg',
+  },
+  'unity-sim': {
+    category: 'Desarrollo 3D · Videojuegos',
+    title: 'Simulador 3D en Unity',
+    description:
+      'MVP en 3D de una tienda automatizada de periféricos y hardware de PC con lógica de clientes, inventario y automatización.',
+    highlights: [
+      'Movimiento de clientes y empleados mediante NavMesh pathfinding.',
+      'Sistema de inventario en múltiples estanterías con reponedores.',
+      'Cajeros automáticos y mejoras globales de capacidad.',
+    ],
+    tags: ['Unity', 'C#', 'NavMesh', 'UI Systems'],
+    url: 'https://github.com/AussoOne-jpg',
+  },
+  'threat-dashboard': {
+    category: 'Ciberseguridad · Datos',
+    title: 'Threat Intelligence Dashboard',
+    description:
+      'Proyecto enfocado en el registro, análisis y monitoreo automatizado de eventos y amenazas de seguridad.',
+    highlights: [
+      'Esquema en SQLite para almacenar registros de ataques e IPs bloqueadas.',
+      'Script generador de tráfico de prueba para validar detección y alertas.',
+      'Diseño orientado a consulta rápida de incidentes.',
+    ],
+    tags: ['Python', 'SQLite', 'Ciberseguridad'],
+    url: 'https://github.com/AussoOne-jpg',
+  },
+};
+
+const modal = document.getElementById('project-modal');
+const modalPanel = document.getElementById('project-modal-panel');
+const modalCategory = document.getElementById('modal-category');
+const modalTitle = document.getElementById('modal-title');
+const modalDescription = document.getElementById('modal-description');
+const modalHighlights = document.getElementById('modal-highlights');
+const modalTags = document.getElementById('modal-tags');
+const modalLink = document.getElementById('modal-link');
+const modalCloseBtn = document.getElementById('modal-close');
+const modalCloseBottom = document.getElementById('modal-close-bottom');
+
+function openProjectModal(projectId) {
+  const project = FEATURED_PROJECTS[projectId];
+  if (!project || !modal) return;
+
+  modalCategory.textContent = project.category;
+  modalTitle.textContent = project.title;
+  modalDescription.textContent = project.description;
+
+  modalHighlights.innerHTML = project.highlights
+    .map((item) => `<li>${item}</li>`)
+    .join('');
+
+  modalTags.innerHTML = project.tags
+    .map(
+      (tag) =>
+        `<span class="rounded-full border border-slate-700 bg-slate-950 px-2.5 py-0.5 text-xs text-sky-300">${tag}</span>`
+    )
+    .join('');
+
+  modalLink.href = project.url;
+
+  modal.classList.remove('hidden');
+  modal.classList.add('flex');
+  document.body.classList.add('overflow-hidden');
+}
+
+function closeProjectModal() {
+  if (!modal) return;
+  modal.classList.add('hidden');
+  modal.classList.remove('flex');
+  document.body.classList.remove('overflow-hidden');
+}
+
+// Eventos en tarjetas
+document.querySelectorAll('[data-project-id]').forEach((card) => {
+  card.addEventListener('click', () => openProjectModal(card.dataset.projectId));
+  card.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter' || e.key === ' ') {
+      e.preventDefault();
+      openProjectModal(card.dataset.projectId);
+    }
+  });
+});
+
+// Eventos para cerrar
+modalCloseBtn?.addEventListener('click', closeProjectModal);
+modalCloseBottom?.addEventListener('click', closeProjectModal);
+modal?.addEventListener('click', (e) => {
+  if (e.target === modal) closeProjectModal();
+});
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && !modal.classList.contains('hidden')) {
+    closeProjectModal();
+  }
+});
