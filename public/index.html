@@ -6,24 +6,25 @@
   <title>Jonathan Fernández | Portafolio</title>
   <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body class="bg-slate-950 text-slate-100 antialiased selection:bg-sky-500/30 selection:text-sky-200">
-  <!-- Fondo sutil con degradado -->
-  <div class="fixed inset-0 -z-10 bg-[radial-gradient(ellipse_at_top,_rgba(56,189,248,0.12),_transparent_55%)]"></div>
+<body class="bg-black text-zinc-100 antialiased selection:bg-red-600/40 selection:text-red-100">
+  <!-- Brillo radial rojo sutil y grilla moderna de fondo -->
+  <div class="fixed inset-0 -z-10 bg-[radial-gradient(ellipse_at_top,_rgba(220,38,38,0.18),_transparent_55%)]"></div>
+  <div class="fixed inset-0 -z-10 bg-[linear-gradient(to_right,rgba(255,255,255,0.03)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,0.03)_1px,transparent_1px)] bg-[size:40px_40px]"></div>
 
   <!-- Navegación -->
-  <nav class="sticky top-0 z-20 border-b border-slate-800/80 bg-slate-950/80 backdrop-blur-md">
+  <nav class="sticky top-0 z-20 border-b border-zinc-900 bg-black/80 backdrop-blur-md">
     <div class="mx-auto flex max-w-5xl items-center justify-between px-4 py-4 sm:px-6">
-      <a href="#" class="text-lg font-bold tracking-tight text-white">
-        JF<span class="text-sky-400">.</span>
+      <a href="#" class="text-lg font-black tracking-wider text-white">
+        JF<span class="text-red-500">.</span>
       </a>
-      <div class="flex items-center gap-6 text-sm text-slate-300">
-        <a href="#proyectos" class="transition hover:text-sky-400">Proyectos</a>
-        <a href="#github" class="transition hover:text-sky-400">GitHub</a>
+      <div class="flex items-center gap-6 text-sm font-medium text-zinc-400">
+        <a href="#proyectos" class="transition hover:text-white">Proyectos</a>
+        <a href="#github" class="transition hover:text-white">GitHub</a>
         <a
           href="https://github.com/AussoOne-jpg"
           target="_blank"
           rel="noopener noreferrer"
-          class="rounded-full border border-slate-700 bg-slate-900 px-3.5 py-1.5 font-medium text-slate-100 transition hover:border-sky-400/60 hover:text-sky-300"
+          class="rounded-full border border-red-500/40 bg-red-600/10 px-4 py-1.5 text-xs font-semibold text-red-400 transition hover:border-red-500 hover:bg-red-600 hover:text-white"
         >
           Ver perfil
         </a>
@@ -31,26 +32,26 @@
     </div>
   </nav>
 
-  <main class="mx-auto max-w-5xl px-4 py-12 sm:px-6 sm:py-16">
+  <main class="mx-auto max-w-5xl px-4 py-14 sm:px-6 sm:py-20">
     <!-- Hero -->
-    <header class="mb-16 sm:mb-20">
-      <span class="inline-flex items-center gap-2 rounded-full border border-sky-500/30 bg-sky-500/10 px-3 py-1 text-xs font-medium text-sky-300">
-        <span class="h-2 w-2 rounded-full bg-emerald-400"></span>
+    <header class="mb-20 sm:mb-24">
+      <span class="inline-flex items-center gap-2 rounded-full border border-zinc-800 bg-zinc-950 px-3.5 py-1 text-xs font-medium text-zinc-300">
+        <span class="h-2 w-2 rounded-full bg-red-500 shadow-[0_0_8px_rgba(239,68,68,0.8)]"></span>
         Viña del Mar, Chile
       </span>
 
-      <h1 class="mt-5 text-4xl font-extrabold tracking-tight text-white sm:text-5xl">
-        Jonathan Fernández
+      <h1 class="mt-6 text-4xl font-black tracking-tight text-white sm:text-6xl">
+        Jonathan <span class="text-red-500">Fernández</span>
       </h1>
-      <p class="mt-4 max-w-2xl text-base leading-relaxed text-slate-400 sm:text-lg">
-        Ingeniero en Informática enfocado en <span class="text-slate-200">desarrollo web</span>,
-        <span class="text-slate-200">ciberseguridad</span> y <span class="text-slate-200">desarrollo 3D en Unity</span>.
+      <p class="mt-4 max-w-2xl text-base leading-relaxed text-zinc-400 sm:text-lg">
+        Ingeniero en Informática enfocado en <span class="text-zinc-100 font-medium">desarrollo web</span>,
+        <span class="text-zinc-100 font-medium">ciberseguridad</span> y <span class="text-zinc-100 font-medium">desarrollo 3D en Unity</span>.
       </p>
 
       <div class="mt-8 flex flex-wrap gap-3">
         <a
           href="#proyectos"
-          class="rounded-lg bg-sky-500 px-5 py-2.5 text-sm font-semibold text-slate-950 transition hover:bg-sky-400"
+          class="rounded-lg bg-red-600 px-6 py-2.5 text-sm font-semibold text-white shadow-[0_0_20px_rgba(220,38,38,0.3)] transition hover:bg-red-500"
         >
           Ver proyectos
         </a>
@@ -58,7 +59,7 @@
           href="https://github.com/AussoOne-jpg"
           target="_blank"
           rel="noopener noreferrer"
-          class="rounded-lg border border-slate-700 bg-slate-900 px-5 py-2.5 text-sm font-semibold text-slate-200 transition hover:border-slate-500 hover:bg-slate-800"
+          class="rounded-lg border border-zinc-800 bg-zinc-950 px-6 py-2.5 text-sm font-semibold text-zinc-200 transition hover:border-red-500/50 hover:text-white"
         >
           GitHub (@AussoOne-jpg)
         </a>
@@ -66,10 +67,12 @@
     </header>
 
     <!-- Proyectos destacados -->
-    <section id="proyectos" class="mb-16 sm:mb-20">
-      <div class="mb-6 flex items-end justify-between border-b border-slate-800 pb-3">
-        <h2 class="text-2xl font-bold tracking-tight text-white">Proyectos destacados</h2>
-        <span class="text-xs text-slate-500">Selección principal</span>
+    <section id="proyectos" class="mb-20 sm:mb-24">
+      <div class="mb-6 flex items-end justify-between border-b border-zinc-900 pb-3">
+        <h2 class="text-2xl font-bold tracking-tight text-white">
+          Proyectos <span class="text-red-500">destacados</span>
+        </h2>
+        <span class="text-xs uppercase tracking-wider text-zinc-500">Selección principal</span>
       </div>
 
       <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
@@ -77,22 +80,22 @@
           data-project-id="ecollifen"
           role="button"
           tabindex="0"
-          class="group flex cursor-pointer flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/60 p-6 transition hover:-translate-y-1 hover:border-sky-500/50 hover:bg-slate-900 focus:border-sky-500 focus:outline-none"
+          class="group flex cursor-pointer flex-col justify-between rounded-2xl border border-zinc-900 bg-zinc-950/90 p-6 transition hover:-translate-y-1 hover:border-red-500/60 hover:shadow-[0_8px_30px_rgba(220,38,38,0.12)] focus:border-red-500 focus:outline-none"
         >
           <div>
-            <h3 class="text-lg font-semibold text-white transition group-hover:text-sky-400">
+            <h3 class="text-lg font-bold text-white transition group-hover:text-red-400">
               Ecollifen E-commerce
             </h3>
-            <p class="mt-2 text-sm leading-relaxed text-slate-400">
+            <p class="mt-2 text-sm leading-relaxed text-zinc-400">
               Menú mega desplegable y reorganización de taxonomía de productos con Astro, Preact y Tailwind CSS.
             </p>
           </div>
-          <div class="mt-5 flex items-center justify-between gap-2">
+          <div class="mt-6 flex items-center justify-between gap-2">
             <div class="flex flex-wrap gap-2">
-              <span class="rounded-full border border-slate-700 bg-slate-950 px-2.5 py-0.5 text-xs text-sky-300">Astro</span>
-              <span class="rounded-full border border-slate-700 bg-slate-950 px-2.5 py-0.5 text-xs text-sky-300">Tailwind</span>
+              <span class="rounded-full border border-zinc-800 bg-black px-2.5 py-0.5 text-xs text-red-400">Astro</span>
+              <span class="rounded-full border border-zinc-800 bg-black px-2.5 py-0.5 text-xs text-red-400">Tailwind</span>
             </div>
-            <span class="text-xs font-medium text-sky-400">Ver detalles →</span>
+            <span class="text-xs font-semibold text-red-500 transition group-hover:translate-x-0.5">Ver detalles →</span>
           </div>
         </article>
 
@@ -100,22 +103,22 @@
           data-project-id="unity-sim"
           role="button"
           tabindex="0"
-          class="group flex cursor-pointer flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/60 p-6 transition hover:-translate-y-1 hover:border-sky-500/50 hover:bg-slate-900 focus:border-sky-500 focus:outline-none"
+          class="group flex cursor-pointer flex-col justify-between rounded-2xl border border-zinc-900 bg-zinc-950/90 p-6 transition hover:-translate-y-1 hover:border-red-500/60 hover:shadow-[0_8px_30px_rgba(220,38,38,0.12)] focus:border-red-500 focus:outline-none"
         >
           <div>
-            <h3 class="text-lg font-semibold text-white transition group-hover:text-sky-400">
+            <h3 class="text-lg font-bold text-white transition group-hover:text-red-400">
               Simulador 3D en Unity
             </h3>
-            <p class="mt-2 text-sm leading-relaxed text-slate-400">
+            <p class="mt-2 text-sm leading-relaxed text-zinc-400">
               MVP de tienda automatizada de periféricos con NavMesh, inventario y cajeros automáticos.
             </p>
           </div>
-          <div class="mt-5 flex items-center justify-between gap-2">
+          <div class="mt-6 flex items-center justify-between gap-2">
             <div class="flex flex-wrap gap-2">
-              <span class="rounded-full border border-slate-700 bg-slate-950 px-2.5 py-0.5 text-xs text-sky-300">Unity</span>
-              <span class="rounded-full border border-slate-700 bg-slate-950 px-2.5 py-0.5 text-xs text-sky-300">C#</span>
+              <span class="rounded-full border border-zinc-800 bg-black px-2.5 py-0.5 text-xs text-red-400">Unity</span>
+              <span class="rounded-full border border-zinc-800 bg-black px-2.5 py-0.5 text-xs text-red-400">C#</span>
             </div>
-            <span class="text-xs font-medium text-sky-400">Ver detalles →</span>
+            <span class="text-xs font-semibold text-red-500 transition group-hover:translate-x-0.5">Ver detalles →</span>
           </div>
         </article>
 
@@ -123,22 +126,22 @@
           data-project-id="threat-dashboard"
           role="button"
           tabindex="0"
-          class="group flex cursor-pointer flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/60 p-6 transition hover:-translate-y-1 hover:border-sky-500/50 hover:bg-slate-900 focus:border-sky-500 focus:outline-none"
+          class="group flex cursor-pointer flex-col justify-between rounded-2xl border border-zinc-900 bg-zinc-950/90 p-6 transition hover:-translate-y-1 hover:border-red-500/60 hover:shadow-[0_8px_30px_rgba(220,38,38,0.12)] focus:border-red-500 focus:outline-none"
         >
           <div>
-            <h3 class="text-lg font-semibold text-white transition group-hover:text-sky-400">
+            <h3 class="text-lg font-bold text-white transition group-hover:text-red-400">
               Threat Intelligence Dashboard
             </h3>
-            <p class="mt-2 text-sm leading-relaxed text-slate-400">
+            <p class="mt-2 text-sm leading-relaxed text-zinc-400">
               Proyecto exploratorio de análisis y monitoreo automatizado de amenazas de seguridad.
             </p>
           </div>
-          <div class="mt-5 flex items-center justify-between gap-2">
+          <div class="mt-6 flex items-center justify-between gap-2">
             <div class="flex flex-wrap gap-2">
-              <span class="rounded-full border border-slate-700 bg-slate-950 px-2.5 py-0.5 text-xs text-sky-300">Python</span>
-              <span class="rounded-full border border-slate-700 bg-slate-950 px-2.5 py-0.5 text-xs text-sky-300">SQLite</span>
+              <span class="rounded-full border border-zinc-800 bg-black px-2.5 py-0.5 text-xs text-red-400">Python</span>
+              <span class="rounded-full border border-zinc-800 bg-black px-2.5 py-0.5 text-xs text-red-400">SQLite</span>
             </div>
-            <span class="text-xs font-medium text-sky-400">Ver detalles →</span>
+            <span class="text-xs font-semibold text-red-500 transition group-hover:translate-x-0.5">Ver detalles →</span>
           </div>
         </article>
       </div>
@@ -146,16 +149,16 @@
 
     <!-- Repositorios de GitHub -->
     <section id="github">
-      <div class="mb-6 flex items-end justify-between border-b border-slate-800 pb-3">
-        <h2 class="text-2xl font-bold tracking-tight text-white">Repositorios en GitHub</h2>
-        <span class="text-xs text-slate-500">Sincronizado vía Node.js</span>
+      <div class="mb-6 flex items-end justify-between border-b border-zinc-900 pb-3">
+        <h2 class="text-2xl font-bold tracking-tight text-white">
+          Repositorios en <span class="text-red-500">GitHub</span>
+        </h2>
+        <span class="text-xs uppercase tracking-wider text-zinc-500">Sincronizado vía Node.js</span>
       </div>
 
       <!-- Buscador y filtros por lenguaje -->
       <div class="mb-6 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-        <div id="language-filters" class="flex flex-wrap gap-2">
-          <!-- Los botones se generan automáticamente desde app.js -->
-        </div>
+        <div id="language-filters" class="flex flex-wrap gap-2"></div>
 
         <div class="relative w-full sm:w-64">
           <input
@@ -163,66 +166,63 @@
             id="repo-search"
             placeholder="Buscar repositorio..."
             autocomplete="off"
-            class="w-full rounded-lg border border-slate-700 bg-slate-900/80 px-3.5 py-2 text-sm text-slate-100 placeholder-slate-500 transition focus:border-sky-500 focus:outline-none focus:ring-1 focus:ring-sky-500"
+            class="w-full rounded-lg border border-zinc-800 bg-zinc-950 px-3.5 py-2 text-sm text-zinc-100 placeholder-zinc-500 transition focus:border-red-500 focus:outline-none focus:ring-1 focus:ring-red-500"
           />
         </div>
       </div>
 
-
       <div id="repos-container" class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-        <!-- Estado de carga (skeleton) -->
-        <div class="h-40 animate-pulse rounded-2xl border border-slate-800 bg-slate-900/50"></div>
-        <div class="h-40 animate-pulse rounded-2xl border border-slate-800 bg-slate-900/50"></div>
-        <div class="h-40 animate-pulse rounded-2xl border border-slate-800 bg-slate-900/50"></div>
+        <div class="h-40 animate-pulse rounded-2xl border border-zinc-900 bg-zinc-950"></div>
+        <div class="h-40 animate-pulse rounded-2xl border border-zinc-900 bg-zinc-950"></div>
+        <div class="h-40 animate-pulse rounded-2xl border border-zinc-900 bg-zinc-950"></div>
       </div>
     </section>
   </main>
 
-  <footer class="border-t border-slate-800/80 py-8 text-center text-xs text-slate-500">
-    Hecho con Node.js, Express y Tailwind CSS · Jonathan Fernández
+  <footer class="border-t border-zinc-900 py-8 text-center text-xs text-zinc-500">
+    Hecho con Node.js, Express y Tailwind CSS · <span class="text-zinc-300">Jonathan Fernández</span>
   </footer>
 
   <!-- Modal de detalles de proyecto -->
   <div
     id="project-modal"
-    class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/80 p-4 backdrop-blur-sm"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-black/85 p-4 backdrop-blur-sm"
     role="dialog"
     aria-modal="true"
     aria-labelledby="modal-title"
   >
     <div
       id="project-modal-panel"
-      class="relative w-full max-w-xl rounded-2xl border border-slate-700 bg-slate-900 p-6 shadow-2xl sm:p-8"
+      class="relative w-full max-w-xl rounded-2xl border border-zinc-800 bg-zinc-950 p-6 shadow-[0_0_50px_rgba(220,38,38,0.15)] sm:p-8"
     >
-      <!-- Botón cerrar -->
       <button
         type="button"
         id="modal-close"
         aria-label="Cerrar modal"
-        class="absolute right-4 top-4 rounded-lg border border-slate-700 bg-slate-800/80 px-2.5 py-1 text-sm text-slate-300 transition hover:border-sky-400 hover:text-white"
+        class="absolute right-4 top-4 rounded-lg border border-zinc-800 bg-black px-2.5 py-1 text-sm text-zinc-400 transition hover:border-red-500 hover:text-white"
       >
         ✕
       </button>
 
-      <span id="modal-category" class="text-xs font-semibold uppercase tracking-wider text-sky-400"></span>
+      <span id="modal-category" class="text-xs font-semibold uppercase tracking-wider text-red-500"></span>
       <h3 id="modal-title" class="mt-1 pr-8 text-2xl font-bold text-white"></h3>
 
-      <p id="modal-description" class="mt-4 text-sm leading-relaxed text-slate-300"></p>
+      <p id="modal-description" class="mt-4 text-sm leading-relaxed text-zinc-300"></p>
 
       <div class="mt-5">
-        <h4 class="text-xs font-semibold uppercase tracking-wider text-slate-400">
+        <h4 class="text-xs font-semibold uppercase tracking-wider text-zinc-500">
           Aspectos clave
         </h4>
-        <ul id="modal-highlights" class="mt-2 space-y-1.5 text-sm text-slate-300 list-disc pl-5"></ul>
+        <ul id="modal-highlights" class="mt-2 list-disc space-y-1.5 pl-5 text-sm text-zinc-300"></ul>
       </div>
 
       <div id="modal-tags" class="mt-6 flex flex-wrap gap-2"></div>
 
-      <div class="mt-6 flex flex-wrap items-center justify-end gap-3 border-t border-slate-800 pt-4">
+      <div class="mt-6 flex flex-wrap items-center justify-end gap-3 border-t border-zinc-900 pt-4">
         <button
           type="button"
           id="modal-close-bottom"
-          class="rounded-lg border border-slate-700 bg-slate-800 px-4 py-2 text-sm font-medium text-slate-200 transition hover:bg-slate-700"
+          class="rounded-lg border border-zinc-800 bg-black px-4 py-2 text-sm font-medium text-zinc-300 transition hover:border-zinc-600 hover:text-white"
         >
           Cerrar
         </button>
@@ -231,15 +231,13 @@
           href="https://github.com/AussoOne-jpg"
           target="_blank"
           rel="noopener noreferrer"
-          class="rounded-lg bg-sky-500 px-4 py-2 text-sm font-semibold text-slate-950 transition hover:bg-sky-400"
+          class="rounded-lg bg-red-600 px-4 py-2 text-sm font-semibold text-white transition hover:bg-red-500"
         >
           Ver en GitHub →
         </a>
       </div>
     </div>
   </div>
-
-
 
   <script src="app.js"></script>
 </body>

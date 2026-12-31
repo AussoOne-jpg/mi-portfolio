@@ -6,6 +6,9 @@ const filtersContainer = document.getElementById('language-filters');
 const searchInput = document.getElementById('repo-search');
 
 function renderLanguageFilters(repos) {
+  const clases = isActive
+  ? 'bg-red-600 text-white border-red-600'
+  : 'bg-zinc-950 text-zinc-400 border-zinc-800 hover:border-red-500/60 hover:text-red-400';
   if (!filtersContainer) return;
 
   // Extraer lenguajes únicos ordenados alfabéticamente
@@ -19,8 +22,8 @@ function renderLanguageFilters(repos) {
     .map((lang) => {
       const isActive = lang === activeLanguage;
       const clases = isActive
-        ? 'bg-sky-500 text-slate-950 border-sky-500'
-        : 'bg-slate-900 text-slate-300 border-slate-700 hover:border-sky-400/60 hover:text-sky-300';
+        ? 'bg-red-500 text-zinc-950 border-red-500'
+        : 'bg-zinc-900 text-zinc-300 border-zinc-700 hover:border-red-400/60 hover:text-red-300';
 
       return `
         <button
@@ -47,7 +50,7 @@ function renderLanguageFilters(repos) {
 function renderRepos(repos) {
   if (repos.length === 0) {
     container.innerHTML = `
-      <p class="col-span-full rounded-xl border border-slate-800 bg-slate-900/40 p-6 text-center text-sm text-slate-400">
+      <p class="col-span-full rounded-xl border border-zinc-900 bg-zinc-950/60 p-6 text-center text-sm text-zinc-400">
         No se encontraron repositorios que coincidan con tu filtro.
       </p>
     `;
@@ -62,29 +65,29 @@ function renderRepos(repos) {
       });
 
       return `
-      <article class="group flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/60 p-5 transition hover:-translate-y-1 hover:border-sky-500/50 hover:bg-slate-900">
+      <article class="group flex flex-col justify-between rounded-2xl border border-zinc-900 bg-zinc-950/90 p-5 transition hover:-translate-y-1 hover:border-red-500/60 hover:shadow-[0_8px_30px_rgba(220,38,38,0.1)]">
         <div>
           <div class="flex items-start justify-between gap-2">
-            <h3 class="truncate text-base font-semibold text-white transition group-hover:text-sky-400">
+            <h3 class="truncate text-base font-bold text-white transition group-hover:text-red-400">
               ${repo.name}
             </h3>
-            <span class="shrink-0 text-xs text-amber-400">★ ${repo.stars}</span>
+            <span class="shrink-0 text-xs text-red-400">★ ${repo.stars}</span>
           </div>
-          <p class="mt-2 line-clamp-3 text-sm leading-relaxed text-slate-400">
+          <p class="mt-2 line-clamp-3 text-sm leading-relaxed text-zinc-400">
             ${repo.description}
           </p>
         </div>
 
-        <div class="mt-5 flex items-center justify-between gap-2 border-t border-slate-800/80 pt-3">
-          <span class="rounded-full border border-slate-700 bg-slate-950 px-2.5 py-0.5 text-xs text-sky-300">
+        <div class="mt-5 flex items-center justify-between gap-2 border-t border-zinc-900 pt-3">
+          <span class="rounded-full border border-zinc-800 bg-black px-2.5 py-0.5 text-xs text-red-400">
             ${repo.language}
           </span>
-          <span class="text-xs text-slate-500">${fecha}</span>
+          <span class="text-xs text-zinc-500">${fecha}</span>
           <a
             href="${repo.url}"
             target="_blank"
             rel="noopener noreferrer"
-            class="text-xs font-semibold text-sky-400 transition hover:text-sky-300"
+            class="text-xs font-semibold text-red-500 transition hover:text-red-400"
           >
             Ver →
           </a>
@@ -207,7 +210,7 @@ function openProjectModal(projectId) {
   modalTags.innerHTML = project.tags
     .map(
       (tag) =>
-        `<span class="rounded-full border border-slate-700 bg-slate-950 px-2.5 py-0.5 text-xs text-sky-300">${tag}</span>`
+        `<span class="rounded-full border border-zinc-800 bg-black px-2.5 py-0.5 text-xs text-red-400">${tag}</span>`
     )
     .join('');
 
