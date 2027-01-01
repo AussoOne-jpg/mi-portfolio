@@ -65,7 +65,10 @@ function renderRepos(repos) {
       });
 
       return `
-      <article class="group flex flex-col justify-between rounded-2xl border border-zinc-900 bg-zinc-950/90 p-5 transition hover:-translate-y-1 hover:border-red-500/60 hover:shadow-[0_8px_30px_rgba(220,38,38,0.1)]">
+      <article 
+      class=" reveal group flex flex-col justify-between rounded-2xl border border-zinc-900 bg-zinc-950/90 p-5 transition hover:-translate-y-1 hover:border-red-500/60 hover:shadow-[0_8px_30px_rgba(220,38,38,0.1)]">
+      style="transition-delay: ${delay}ms;"
+
         <div>
           <div class="flex items-start justify-between gap-2">
             <h3 class="truncate text-base font-bold text-white transition group-hover:text-red-400">
@@ -250,3 +253,27 @@ document.addEventListener('keydown', (e) => {
     closeProjectModal();
   }
 });
+
+// --- Animaciones de aparición al hacer scroll ---
+const revealObserver = new IntersectionObserver(
+  (entries, observer) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  },
+  {
+    threshold: 0.12,
+    rootMargin: '0px 0px -40px 0px',
+  }
+);
+
+function observeReveals(root = document) {
+  root.querySelectorAll('.reveal:not(.is-visible)').forEach((el) => {
+    revealObserver.observe(el);
+  });
+}
+
+observeReveals();
