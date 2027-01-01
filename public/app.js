@@ -276,4 +276,28 @@ function observeReveals(root = document) {
   });
 }
 
+// --- Copiar correo al portapapeles ---
+const copyEmailBtn = document.getElementById('copy-email-btn');
+const copyFeedback = document.getElementById('copy-feedback');
+
+if (copyEmailBtn) {
+  copyEmailBtn.addEventListener('click', async () => {
+    const email = copyEmailBtn.dataset.email;
+
+    try {
+      await navigator.clipboard.writeText(email);
+      copyEmailBtn.textContent = 'Copiado ✓';
+      copyFeedback?.classList.remove('hidden');
+
+      setTimeout(() => {
+        copyEmailBtn.textContent = 'Copiar correo';
+        copyFeedback?.classList.add('hidden');
+      }, 2500);
+    } catch (err) {
+      console.error('No se pudo copiar el correo:', err);
+      copyEmailBtn.textContent = 'Error al copiar';
+    }
+  });
+}
+
 observeReveals();
